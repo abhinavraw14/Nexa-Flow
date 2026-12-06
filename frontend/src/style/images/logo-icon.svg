@@ -1,0 +1,14 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nfGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="36" height="36" rx="10" fill="url(#nfGrad)"/>
+  <path d="M10 25V11L18 19L26 11V25" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="10" cy="11" r="2.2" fill="#A5F3FC"/>
+  <circle cx="18" cy="19" r="2.2" fill="#FFFFFF"/>
+  <circle cx="26" cy="11" r="2.2" fill="#A5F3FC"/>
+  <path d="M10 25H14.5M21.5 25H26" stroke="#A5F3FC" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
