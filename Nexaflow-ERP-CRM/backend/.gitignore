@@ -1,0 +1,35 @@
+node_modules/
+
+*.zip
+.DS_Store
+.idea
+notes.md
+.env.local
+
+*.pdf
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.vscode/
+.idea/
